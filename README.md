@@ -164,6 +164,7 @@ Supabase, Cloudflare, AWS — all confirmed absent). The ones that do, verified 
 | [Pluralsight](https://www.pluralsight.com/affiliate) | $1/trial + 30%/10%/5% one-time | 7 d | CJ | ★★ dev learning |
 | [DigitalOcean](https://www.digitalocean.com/affiliates) | 10% recurring, 12 mo | n/d | Awin/CJ | ★★ hosting |
 | [Netlify](https://www.netlify.com/partners/) | 20% recurring, 12–24 mo | n/d | PartnerStack | ★★ Jamstack |
+| [IMBA Wallet CPA](https://cpa.imbawallet.com/) | 40% recurring lifetime | 30 d | USDT TRC-20, $50 | ★★★ crypto fintech / AI agents |
 | [Vercel / v0](https://partners.dub.co/v0) | 30% recurring, 6 mo + $5/lead | n/d | Dub | ★★ frontend |
 
 Closed/dead: Hetzner (sunset 2026-06-15), Notion (closed to new), ShareASale (defunct→Awin), Heroku (dead).
