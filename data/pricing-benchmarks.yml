@@ -99,6 +99,14 @@ anchors:
       secondary: "$800"
       sponsored_guest_post: "$5,000"
 
+  - source: "B2B Influencers — newsletter asking prices (2026-12-01, estimate / reference only)"
+    url: https://b2binfluencer.marketing/research/sponsorship-prices/
+    facts:
+      sample: "53 B2B newsletter price lists. Each placement offer counts once."
+      advertised_per_placement: "Median $999. The middle 50% ranged from $400 to $1,750."
+      per_1000_subscribers: "Median $39 among offers with a published subscriber count."
+      note: "Use this to compare newsletter offers only. The study did not measure payments, opens or rates by GitHub star count."
+
   - source: "DigitalOcean — OSS credits (not paid sponsorship)"
     url: https://github.com/Aniket-508/awesome-oss-perks
     facts:
