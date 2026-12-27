@@ -104,6 +104,7 @@ Statuses verified 2026-06-29 against official sites. Fees are **reference only**
 | [Polar](docs/polar.md) | billing MoR | 🔄 pivoted | 5%+50¢ → 3.40%+30¢ | paid SaaS/AI billing+tax. **Not sponsorship** |
 | Buy Me a Coffee | donation | ✅ alive | 5% + Stripe processing | one-off tips |
 | Ko-fi | donation | ⚠ unverified | 0% donations; Gold ~$12/mo (verify) | direct PayPal/Stripe tips |
+| Buy Me a Tokens | donation | ✅ alive | 0% platform + processor fees | AI tool costs; own Stripe/PayPal |
 | Patreon | subscription | ✅ alive | 10% | recurring memberships |
 | thanks.dev | donation | ✅ alive | 5% | auto-fund your dependency tree |
 | StackAid | donation | ✅ alive | subs from $15/mo | fund direct + transitive deps |

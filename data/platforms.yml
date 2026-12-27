@@ -147,6 +147,26 @@ platforms:
       - "5% on non-donation revenue unless Gold"
     notes: "IMPORTANT: confirm current numbers in a browser at ko-fi.com/pricing before publishing. The 0%-donation model is the appeal; verify the Gold price and membership/shop cut."
 
+  - name: Buy Me a Tokens
+    category: donation
+    url: https://buymeatokens.com
+    docs: https://buymeatokens.com/about
+    status: alive
+    best_for: "Developers who want supporters to help cover their AI tool costs."
+    monetization_model:
+      platform_fee: "0% platform commission; payment provider fees still apply (estimate / reference only)"
+      payments: "Direct to the creator's own Stripe or PayPal account; the platform does not hold funds"
+    region: "Depends on Stripe / PayPal availability"
+    payout_support: "Through the creator's own Stripe or PayPal account"
+    pros:
+      - "0% platform commission"
+      - "Direct payments and a README badge"
+      - "Open source (AGPL-3.0)"
+    cons:
+      - "Young platform"
+      - "No recurring memberships yet"
+    notes: "Official page fetched 2026-12-27: https://buymeatokens.com/about. Added by the platform's developer (disclosure)."
+
   - name: Patreon
     category: subscription
     url: https://www.patreon.com
