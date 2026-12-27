@@ -49,6 +49,7 @@ That means two things:
 | [Make](https://www.make.com/en/affiliate) | Automation | 35% recurring 12 mo | 30 d | Wise, $100 + ≥3 users | ★★ low-code automation |
 | [Raycast](https://www.raycast.com/blog/affiliate-program) | macOS devtool | 30% recurring (Pro) | n/d | Wise, £50 | ★★ macOS audience only |
 | [Pluralsight](https://www.pluralsight.com/affiliate) | Dev learning | $1/free trial + 30%/10%/5% one-time | 7 d | CJ | ★★ dev-learning audience |
+| [Bitpont](https://www.bitpont.com/referrals/) | Trading API | 20% of qualifying fees received (reference only) | First accepted wallet invitation, no fixed expiry stated | Original token, manual review, no separate minimum | Wallet and trading agent projects · [API guide](https://www.bitpont.com/help/ai-agents/referral-receipts-and-payouts/) · checked 2026-12-27 |
 | [DigitalOcean](https://www.digitalocean.com/affiliates) | Cloud hosting | 10% recurring 12 mo (affiliate) OR $25 credit (referral) | n/d | Network (Awin/CJ) | ★★ deploy/host; use affiliate for cash |
 | [Netlify](https://www.netlify.com/partners/) | Jamstack hosting | 20% recurring, up to 12–24 mo | n/d | PartnerStack (application required) | ★★ frontend deploy |
 | [Vercel / v0](https://partners.dub.co/v0) | Frontend deploy | v0: 30% recurring 6 mo + $5/lead | n/d | Dub | ★★ v0/AI-editor centric |

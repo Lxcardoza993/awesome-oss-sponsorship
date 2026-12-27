@@ -145,6 +145,19 @@ active_programs:
     network: CJ
     oss_fit: "Yes — dev/IT skills learning platform."
 
+  - name: Bitpont
+    category: trading_api
+    url: https://www.bitpont.com/referrals/
+    docs: https://www.bitpont.com/help/ai-agents/referral-receipts-and-payouts/
+    status: active
+    commission: "20% of each qualifying fee Bitpont receives after wallet attribution (reference only)."
+    cookie_days: null
+    payout: "Manual review and payment in the original token. Any positive available token balance can be requested."
+    min_payout: null  # No separate minimum per token.
+    network: direct
+    oss_fit: "Wallet and trading agent developers can check receipts and request payouts through the API."
+    notes: "Checked 2026-12-27. Free to join with a Solana wallet. The first accepted invitation stays assigned to the wallet. No fixed expiry is stated. Only eligible products qualify. Supported direct deBridge orders from Solana require review."
+
   - name: DigitalOcean
     category: cloud_hosting
     url: https://www.digitalocean.com/affiliates
