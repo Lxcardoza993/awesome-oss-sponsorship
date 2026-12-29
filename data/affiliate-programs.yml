@@ -188,14 +188,14 @@ active_programs:
     url: https://foragent.io/affiliates
     docs: https://foragent.io/affiliates#terms
     status: active
-    commission: "50% recurring (Founding Partner, first 50 partners) on paid Pro ($9.99/mo or $95.88/yr) and Scale ($29.99/mo or $287.88/yr) subscriptions for first 12 billing months; annual plans pay $47.94 (Pro) or $143.94 (Scale) in a single payout after 30-day hold"
+    commission: "Recurring commission on paid subscriptions; see https://foragent.io/affiliates for current rate, duration, and plan terms"
     cookie_days: 60
-    payout: "PromoteKit via Stripe Connect (monthly, 30-day refund hold)"
+    payout: "PromoteKit (monthly after 30-day refund hold; see official page for current payout details)"
     min_payout: "$20"
     network: promotekit
-    referred_user_credit: "20% off first 3 months on monthly plans via partner promo code (annual plans already include 20% off and do not stack)"
+    referred_user_credit: "See https://foragent.io/affiliates for current referral terms"
     oss_fit: "Strong fit for AI coding-agent, MCP, Claude Code, Codex, and developer-tool repositories."
-    notes: "Signup portal at https://foragent.promotekit.com; updated to 50% Founding Partner terms and $20 min payout. Verified 2026-12-11."
+    notes: "Application details and current program terms are published at https://foragent.io/affiliates. Verified 2026-12-29."
 
 # ---------------------------------------------------------------------------
 # Closed / sunset / dead — flag explicitly so readers don't waste time.
