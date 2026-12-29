@@ -183,6 +183,20 @@ active_programs:
     oss_fit: "Yes — Vercel/v0 squarely Next.js/frontend-deploy; revenue share is v0/AI-editor centric."
     notes: "No standard Vercel/Next.js referral commission — the active program is v0-based."
 
+  - name: ForAgent
+    category: ai_devtool
+    url: https://foragent.io/affiliates
+    docs: https://foragent.io/affiliates#terms
+    status: active
+    commission: "Recurring commission on paid subscriptions; see https://foragent.io/affiliates for current rate, duration, and plan terms"
+    cookie_days: 60
+    payout: "PromoteKit (monthly after 30-day refund hold; see official page for current payout details)"
+    min_payout: "$20"
+    network: promotekit
+    referred_user_credit: "See https://foragent.io/affiliates for current referral terms"
+    oss_fit: "Strong fit for AI coding-agent, MCP, Claude Code, Codex, and developer-tool repositories."
+    notes: "Application details and current program terms are published at https://foragent.io/affiliates. Verified 2026-12-29."
+
 # ---------------------------------------------------------------------------
 # Closed / sunset / dead — flag explicitly so readers don't waste time.
 # ---------------------------------------------------------------------------
